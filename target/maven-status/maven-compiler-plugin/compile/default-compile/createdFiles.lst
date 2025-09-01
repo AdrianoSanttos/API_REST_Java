@@ -1,0 +1,7 @@
+com\viasoft\emailapi\controller\EmailController.class
+com\viasoft\emailapi\exception\GlobalExceptionHandler.class
+com\viasoft\emailapi\dto\EmailRequestDTO.class
+com\viasoft\emailapi\service\EmailService.class
+com\viasoft\emailapi\dto\EmailOciDTO.class
+com\viasoft\emailapi\dto\EmailAwsDTO.class
+com\viasoft\emailapi\EmailApiApplication.class
